@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roamly — thoughtfully planned trips, stays and journeys.">
+  <title>Roamly — Find your somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">r.</span> roamly<span class="brand-dot">.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#stays">Stays & flights</a><a href="#journal">Travel journal</a>
+  </nav>
+  <div class="header-actions"><button class="text-btn" id="loginOpen">Log in</button><button class="btn btn-dark btn-small" id="signupOpen">Join Roamly <span>↗</span></button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-image"></div><div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow light">THE WORLD IS A LITTLE CLOSER</p>
+    <h1>Find your<br><em>somewhere.</em></h1>
+    <p class="hero-copy">Good trips start with a feeling. We'll help you find the place, the people and the little moments worth travelling for.</p>
+    <a class="btn btn-cream" href="#destinations">Explore destinations <span>↗</span></a>
+  </div>
+  <div class="hero-note"><span class="note-line"></span><span>Curated journeys, made personal</span></div>
+  <div class="hero-count"><strong>01</strong> <span>/ 04</span></div>
+</section>
+
+<section class="search-wrap">
+  <form class="search-panel" id="searchForm">
+    <label><span>GOING TO</span><input id="searchPlace" placeholder="Where do you want to go?"></label>
+    <label><span>TRIP TYPE</span><select id="searchType"><option value="">Any experience</option><option>Adventure</option><option>Beach</option><option>Culture</option><option>Nature</option></select></label>
+    <label><span>YOUR BUDGET</span><select id="searchBudget"><option value="">Any budget</option><option value="25000">Under ₹25,000</option><option value="50000">Under ₹50,000</option><option value="100000">Under ₹1,00,000</option></select></label>
+    <button class="btn btn-orange" type="submit">Find a trip <span>↗</span></button>
+  </form>
+</section>
+
+<section class="section intro-section" id="experiences">
+  <div><p class="eyebrow">TRAVEL, YOUR WAY</p><h2>Less scrolling.<br><em>More stories.</em></h2></div>
+  <div class="intro-copy"><p>We believe the best journeys aren't measured in miles. They're measured in the sunrise you woke up for, the food you still think about, and the people you met along the way.</p><a class="under-link" href="#destinations">A little more about us <span>↗</span></a></div>
+</section>
+
+<section class="section destinations-section" id="destinations">
+  <div class="section-heading"><div><p class="eyebrow">THE SHORTLIST</p><h2>Places that stay<br><em>with you.</em></h2></div><p class="muted heading-side">A few good places to start.<br>There's a whole world after these.</p></div>
+  <div class="filter-row"><div class="filter-chips" id="filterChips"><button class="chip active" data-filter="All">All places</button><button class="chip" data-filter="Adventure">Adventure</button><button class="chip" data-filter="Beach">Beach</button><button class="chip" data-filter="Culture">Culture</button><button class="chip" data-filter="Nature">Nature</button></div><span class="result-count" id="resultCount">06 destinations</span></div>
+  <div class="destination-grid" id="destinationGrid"></div>
+</section>
+
+<section class="quote-band">
+  <div class="quote-mark">“</div><blockquote>We travel not to escape life,<br>but for life not to escape us.</blockquote><p>— ROBIN YOUNG</p>
+</section>
+
+<section class="section package-section" id="packages">
+  <div class="section-heading"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Trips with the<br><em>details sorted.</em></h2></div><a class="under-link" href="#destinations">Browse all trips ↗</a></div>
+  <div class="package-feature">
+    <div class="package-photo"></div>
+    <div class="package-info"><p class="eyebrow light">ROAMLY FAVOURITE · 6 DAYS</p><h3>Himalayan<br>slow living</h3><p>A little mountain air, quiet villages, winding roads and mornings that don't need an alarm.</p><div class="package-meta"><span>From <strong>₹32,500</strong> / person</span><span>★ 4.9 (128 reviews)</span></div><button class="btn btn-cream" data-package="Himalayan slow living">View this journey ↗</button></div>
+  </div>
+</section>
+
+<section class="section travel-tools" id="stays">
+  <div class="section-heading"><div><p class="eyebrow">MAKE IT HAPPEN</p><h2>Every little detail,<br><em>in one place.</em></h2></div><p class="muted heading-side">Plan the practical bits without<br>losing the excitement.</p></div>
+  <div class="tools-grid">
+    <article class="tool-card hotel-card"><div class="tool-icon">⌂</div><p class="eyebrow">A GOOD NIGHT'S REST</p><h3>Find your stay.</h3><p>From tucked-away homestays to that hotel with the perfect view.</p><button class="under-link" data-open="hotel">Explore stays ↗</button></article>
+    <article class="tool-card flight-card"><div class="tool-icon">↗</div><p class="eyebrow">GETTING THERE</p><h3>Take the scenic route.</h3><p>Compare your journey options and keep the travel day simple.</p><button class="under-link" data-open="flight">Plan a flight ↗</button></article>
+    <article class="tool-card itinerary-card"><div class="tool-icon">☷</div><p class="eyebrow">YOUR TRIP, YOUR PACE</p><h3>Make a little plan.</h3><p>Save the places you love and build an itinerary that feels like you.</p><button class="under-link" data-open="itinerary">Build itinerary ↗</button></article>
+  </div>
+</section>
+
+<section class="gallery-section section" id="gallery">
+  <div class="section-heading"><div><p class="eyebrow">POSTCARDS FROM EVERYWHERE</p><h2>The world, in<br><em>little moments.</em></h2></div><p class="muted heading-side">A visual reminder to take<br>that trip you've been saving.</p></div>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Snowy mountain under a starry sky">
+    <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=700" alt="Clear turquoise sea">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Open landscape at golden hour">
+    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Colourful coastal village">
+  </div>
+</section>
+
+<section class="section reviews-section" id="journal">
+  <div class="review-heading"><p class="eyebrow">KIND WORDS, REAL PEOPLE</p><h2>Good trips leave<br><em>good stories.</em></h2><button class="btn btn-outline" id="reviewOpen">Leave a review +</button></div>
+  <div class="review-content"><div class="review-stars">★★★★★</div><blockquote id="featuredReview">“The best part was how unhurried everything felt. We found places we would never have discovered on our own.”</blockquote><div class="review-person"><div class="avatar">AM</div><div><strong id="reviewerName">Ananya M.</strong><span>Traveller · Spiti Valley</span></div></div><div class="review-controls"><button id="prevReview" aria-label="Previous review">←</button><button id="nextReview" aria-label="Next review">→</button></div></div>
+</section>
+
+<section class="contact-section" id="contact"><div><p class="eyebrow light">HAVE A QUESTION?</p><h2>Let's talk<br><em>travel.</em></h2><p>Tell us what you're dreaming of. We'll help you take the first step.</p></div><form id="contactForm" class="contact-form"><label>Your name<input required placeholder="Name"></label><label>Email address<input required type="email" placeholder="you@example.com"></label><label>What's on your mind?<textarea required rows="3" placeholder="I'm thinking about..."></textarea></label><button class="btn btn-cream" type="submit">Send a note ↗</button><p class="form-message" id="contactMessage"></p></form></section>
+</main>
+
+<footer class="footer"><a class="brand brand-light" href="#home"><span class="brand-mark">r.</span> roamly<span class="brand-dot">.</span></a><p>Go somewhere. Feel something.</p><div><a href="#destinations">Destinations</a><a href="#contact">Contact</a><button id="adminOpen">Admin</button></div><small>© 2026 Roamly Travel Co. Made for curious people.</small></footer>
+
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
